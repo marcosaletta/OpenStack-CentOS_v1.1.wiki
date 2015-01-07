@@ -15,4 +15,16 @@ An example for a static configuration looks like this:
 `IPADDR=10.10.20.5`  
 `ONBOOT=yes`  
 `NETMASK`, `IPADDR` and  `HWADDR` are network dependent.  
- 
+   
+To install the required `python-mysqldb`:    
+`yum install MySQL-python.x86_64`  
+  
+To install `epel` repository (if CentOS version is 6):  
+`su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`  
+If the version of CentOS is different please refer to   
+[EPEL FAQ](https://fedoraproject.org/wiki/EPEL/FAQ)  
+  
+To install `icehouse` repository:  
+`yum install yum-plugin-priorities`  
+`yum install -y http://repos.fedorapeople.org/repos/openstack/openstack-icehouse/rdo-release-icehouse-3.noarch.rpm`  
+**NOTE** At `http://repos.fedorapeople.org/repos/openstack/openstack-icehouse/` in available also the versione 4.  
