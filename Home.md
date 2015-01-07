@@ -27,4 +27,4 @@ If the version of CentOS is different please refer to
 To install `icehouse` repository:  
 `yum install yum-plugin-priorities`  
 `yum install -y http://repos.fedorapeople.org/repos/openstack/openstack-icehouse/rdo-release-icehouse-3.noarch.rpm`  
-**NOTE** At `http://repos.fedorapeople.org/repos/openstack/openstack-icehouse/` in available also the versione 4.  
+**NOTE** At `http://repos.fedorapeople.org/repos/openstack/openstack-icehouse/` is available also the versione 4.  
