@@ -15,7 +15,10 @@ An example for a static configuration looks like this:
 `IPADDR=10.10.20.5`  
 `ONBOOT=yes`  
 `NETMASK`, `IPADDR` and  `HWADDR` are network dependent.  
-   
+  
+Before going on update the system using:  
+`yum update`
+     
 To install the required `python-mysqldb`:    
 `yum install MySQL-python.x86_64`  
   
