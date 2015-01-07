@@ -14,5 +14,5 @@ An example for a static configuration looks like this:
 `BOOTPROTO=static`  
 `IPADDR=10.10.20.5`  
 `ONBOOT=yes`  
-`NETMASK', `IPADDR` and  `HWADDR` are network dependent.  
+`NETMASK`, `IPADDR` and  `HWADDR` are network dependent.  
  
