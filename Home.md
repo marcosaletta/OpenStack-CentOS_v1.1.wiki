@@ -45,13 +45,15 @@ To install `Ceph` on the three nodes there are some differences with respect to 
 First you need to edit (create) the file `/etc/yum.repos.d/ceph.repo` as `ceph` user  
 `sudo vi /etc/yum.repos.d/ceph.repo`  
 with  
-`[ceph-noarch]`  
-`name=Ceph noarch packages`  
-`baseurl=http://ceph.com/rpm-{ceph-release}/{distro}/noarch`  
-`enabled=1`  
-`gpgcheck=1`  
-`type=rpm-md`  
-`gpgkey=https://ceph.com/git/?p=ceph.git;a=blob_plain;f=keys/release.asc`  
+```
+[ceph-noarch]  
+name=Ceph noarch packages  
+baseurl=http://ceph.com/rpm-{ceph-release}/{distro}/noarch  
+enabled=1  
+gpgcheck=1  
+type=rpm-md  
+gpgkey=https://ceph.com/git/?p=ceph.git;a=blob_plain;f=keys/release.asc
+```  
 for add the package to your repository.  
 These instructions and those that follow are taken from the [Ceph-Preflight](http://ceph.com/docs/master/start/quick-start-preflight/) guide.  
 Than update your repository and install `ceph-deploy`:  
