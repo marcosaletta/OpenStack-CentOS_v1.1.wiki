@@ -56,7 +56,7 @@ Than update your repository and install `ceph-deploy`:
 `sudo yum update && sudo yum install ceph-deploy`  
 Check also that `openssh-server` in installed.  
 Edit (crete) the `/.ssh/config` file as follow:  
-    Host node1  
+`    Host node1  
         Hostname node1  
       User ceph 
     Host node2  
@@ -64,5 +64,5 @@ Edit (crete) the `/.ssh/config` file as follow:
       User ceph  
     Host node3   
       Hostname node3  
-      User ceph  
+      User ceph`  
  
