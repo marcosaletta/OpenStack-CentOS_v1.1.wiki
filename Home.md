@@ -37,3 +37,32 @@ To install `icehouse` repository:
 `yum install -y http://repos.fedorapeople.org/repos/openstack/openstack-icehouse/rdo-release-icehouse-3.noarch.rpm`  
 **NOTE** At `http://repos.fedorapeople.org/repos/openstack/openstack-icehouse/` is available also the versione 4.    
 `yum install openstack-utils` (using `-- enablerepo=epel` might be needed).  
+  
+## Ceph Installation  
+To install `Ceph` on the three nodes there are some differences with respect to the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) guide.  
+First you need to edit (create) the file `/etc/yum.repos.d/ceph.repo` as `ceph` user  
+`sudo vi /etc/yum.repos.d/ceph.repo`  
+with  
+`[ceph-noarch]`  
+`name=Ceph noarch packages`  
+`baseurl=http://ceph.com/rpm-{ceph-release}/{distro}/noarch`  
+`enabled=1`  
+`gpgcheck=1`  
+`type=rpm-md`  
+`gpgkey=https://ceph.com/git/?p=ceph.git;a=blob_plain;f=keys/release.asc`  
+for add the package to your repository.  
+These instructions and those that follow are taken from the [Ceph-Preflight](http://ceph.com/docs/master/start/quick-start-preflight/) guide.  
+Than update your repository and install `ceph-deploy`:  
+`sudo yum update && sudo yum install ceph-deploy`  
+Check also that `openssh-server` in installed.  
+Edit (crete) the `/.ssh/config` file as follow:  
+`Host node1`  
+`   Hostname node1`  
+`   User ceph`  
+`Host node2`  
+`   Hostname node2`  
+`   User ceph`  
+`Host node3`   
+`  Hostname node3`  
+`   User ceph`  
+ 
