@@ -16,6 +16,7 @@ An example for a static configuration looks like this:
 `ONBOOT=yes`  
 `NETMASK`, `IPADDR` and  `HWADDR` are network dependent.  
   
+To simplify the recognition of different nodes edit the `HOSTNAME` field  in the `/etc/sysconfig/network`, in order to change the name on the screen. The modification will be set at the next reboot.    
 Before going on update the system using:  
 `yum update`
      
