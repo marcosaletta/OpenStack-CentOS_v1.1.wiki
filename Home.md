@@ -66,6 +66,13 @@ Host node2
 Host node3  
    Hostname node3  
    User ceph
-```
-
+```  
+Befor proceeding with the ceph's installation is required to disabled `reuiretty` and `selinux`on all nodes.  
+To disable `requiretty` you must use  
+`sudo visudo`  
+and comment with `#` the line  
+`Defaults    requiretty`  
+ To disable `selinux' use  
+`sudo vi /etc/selinux/config`  
+and change `SELINUX=enforcing` to `SELINUX=disabled`. 
  
