@@ -63,6 +63,6 @@ Edit (crete) the `/.ssh/config` file as follow:
 `      Hostname node2`  
 `      User ceph`  
 `    Host node3`   
-`      Hostname node3`  
-`      User ceph`  
+    `      Hostname node3`  
+    `      User ceph`  
  
