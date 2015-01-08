@@ -78,5 +78,9 @@ and comment with `#` the line
 `Defaults    requiretty`  
  To disable `selinux` use  
 `sudo vi /etc/selinux/config`  
-and change `SELINUX=enforcing` to `SELINUX=disabled`. 
+and change `SELINUX=enforcing` to `SELINUX=disabled`.
+Now it is possible to proceed with the installation using `ceph-deploy` as described in the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) guide.  
+The only difference is the option `--stable firefox` at the end of the command `ceph-deploy`:   
+`ceph-deploy install node01 node02 node03 --stable firefly`  
+The options force the version of ceph to firefly, to make sure that the newest giant is not installed instead.
  
