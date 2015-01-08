@@ -9,11 +9,13 @@ As is described in the guide [Prisma](https://github.com/pon-prisma/OpenStack-In
 In CentOS the configuration files for the network interfaces are in  
 `vi /etc/sysconfig/network-scripts/`  
 An example for a static configuration looks like this:  
-`NETMASK=255.255.255.0`  
-`HWADDR=02:00:0a:0a:14:05`  
-`BOOTPROTO=static`  
-`IPADDR=10.10.20.5`  
-`ONBOOT=yes`  
+```
+NETMASK=255.255.255.0  
+HWADDR=02:00:0a:0a:14:05  
+BOOTPROTO=static  
+IPADDR=10.10.20.5  
+ONBOOT=yes
+```  
 `NETMASK`, `IPADDR` and  `HWADDR` are network dependent.  
   
 To simplify the recognition of different nodes edit the `HOSTNAME` field  in the `/etc/sysconfig/network`, in order to change the name on the screen. The modification will be set at the next reboot.      
