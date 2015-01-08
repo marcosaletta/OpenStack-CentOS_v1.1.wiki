@@ -76,7 +76,7 @@ To disable `requiretty` you must use
 `sudo visudo`  
 and comment with `#` the line  
 `Defaults    requiretty`  
- To disable `selinux' use  
+ To disable `selinux` use  
 `sudo vi /etc/selinux/config`  
 and change `SELINUX=enforcing` to `SELINUX=disabled`. 
  
