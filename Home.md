@@ -99,4 +99,15 @@ If you are getting some authentication problems try first stopping iptables and 
 ```
 scp <cluster_name>.client.admin.keyring osd-node-name:/etc/ceph (or your osd-node installation directory)
 scp /var/lib/ceph/bootstrap-osd/ceph.keyring osd-node-name:/var/lib/ceph/bootstrap-osd  (create bootstrap-osd direcrory on osd-node if not there) 
-``` 
+```   
+From there ti's possible to follow again the Prisma guide for the next steps.  
+Note that you must use the syntax  
+`sudo /etc/init.d/ceph command`  
+instead of (for example)  
+`sudo restart ceph-osd-all`.  
+So, to restart the OSD daemons
+```
+sudo /etc/init.d/ceph stop osd  
+sudo /etc/init.d/ceph start osd
+```  
+   
