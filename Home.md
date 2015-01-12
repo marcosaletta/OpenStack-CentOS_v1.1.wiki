@@ -86,4 +86,5 @@ The options force the version of ceph to firefly, to make sure that the newest g
 Follow the instructions of the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) until you reach the configuration of `OSD` nodes.  
 As first instance, as also suggested in [Ceph-Preflight](http://ceph.com/docs/master/start/quick-start-preflight/), it's easiest to use a directory instead of a full volume for the `OSD` daemons.  
 In each OSD node create the directory `/var/local/osd#`, where `#` is the number relative to the OSD.  
+  
  
