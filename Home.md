@@ -90,6 +90,13 @@ In each OSD node create the directory `/var/local/osd#`, where `#` is the number
 To prepare the OSDs use   
 `ceph-deploy osd prepare {ceph-node}:/path/to/directory`  
 as, for example  
-`ceph-deploy osd prepare node2:/var/local/osd0 node3:/var/local/osd1`  
-   
- 
+`ceph-deploy osd prepare node2:/var/local/osd0 node3:/var/local/osd1`    
+Finally, to activate the OSDs  
+`ceph-deploy osd activate {ceph-node}:/path/to/directory`  
+For example:  
+'ceph-deploy osd activate node2:/var/local/osd0 node3:/var/local/osd1'  
+If you are getting some authentication problems try first stopping iptables and then to copy two keys from the admin node to the OSD nodes:  
+```
+scp <cluster_name>.client.admin.keyring ceph-server02:/etc/ceph (or your ceph-server02 installation directory)
+scp /var/lib/ceph/bootstrap-osd/ceph.keyring ceph-server02:/var/lib/ceph/bootstrap-osd  (create bootstrap-osd direcrory on ceph-server02 if not there) 
+``` 
