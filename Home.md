@@ -94,7 +94,7 @@ as, for example
 Finally, to activate the OSDs  
 `ceph-deploy osd activate {ceph-node}:/path/to/directory`  
 For example:  
-'ceph-deploy osd activate node2:/var/local/osd0 node3:/var/local/osd1'  
+`ceph-deploy osd activate node2:/var/local/osd0 node3:/var/local/osd1`  
 If you are getting some authentication problems try first stopping iptables and then to copy two keys from the admin node to the OSD nodes:  
 ```
 scp <cluster_name>.client.admin.keyring osd-node-name:/etc/ceph (or your osd-node installation directory)
@@ -110,4 +110,6 @@ So, to restart the OSD daemons
 sudo /etc/init.d/ceph stop osd  
 sudo /etc/init.d/ceph start osd
 ```  
-   
+  
+To use a complete volume instead of a folder the steps are the same:  
+``    
