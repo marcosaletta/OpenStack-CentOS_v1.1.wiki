@@ -111,5 +111,9 @@ sudo /etc/init.d/ceph stop osd
 sudo /etc/init.d/ceph start osd
 ```  
   
-To use a complete volume instead of a folder the steps are the same:  
-``    
+To use a complete volume instead of a folder the steps are the same.  
+To era  
+`ceph-deploy disk zap {ceph-node}:device-name`  
+for example  
+` ceph-deploy disk zap node03:vdc`  
+    
