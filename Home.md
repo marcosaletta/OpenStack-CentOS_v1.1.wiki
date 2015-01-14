@@ -119,7 +119,7 @@ for example
 and to create the OSD  
 `ceph-deploy osd create {ceph-node}:device-name`  
 for example  
-`ceph-deploy osd create node03:vdd`  
+`ceph-deploy osd create node03:vdc`  
 With `ceph-deploy osd create` you cen prepare OSDs, deploy them to the OSD node(s) and activate them in one step. This command is a convenience method for executing the prepare and activate command sequentially.  
  
     
