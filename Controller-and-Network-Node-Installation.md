@@ -1,0 +1,17 @@
+# Controller node installation  
+  
+## MySQL installation/configuration  
+
+To install `mysql-python` and `mysql-server`  
+```  
+yum install MySQL-python.x86_64  
+yum install mysql-server.x86_64  
+``` 
+If the request for the password of root doesn't start during the installation use  
+`service mysqld start`  
+to start the service and then 
+`/usr/bin/mysql_secure_installation`  
+to set the password. The first time you use this command, obviously, there wont be any password set, so press enter at the first question.  
+The next question is `Set root password?`, so replay yes and chose the root's password for the database.  
+It's recommended to chose something strong and different for the system's one.  
+Replay "yes" to all the others.      
