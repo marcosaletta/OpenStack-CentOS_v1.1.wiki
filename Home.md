@@ -112,8 +112,14 @@ sudo /etc/init.d/ceph start osd
 ```  
   
 To use a complete volume instead of a folder the steps are the same.  
-To era  
+So, to delete its partitions table  
 `ceph-deploy disk zap {ceph-node}:device-name`  
 for example  
-` ceph-deploy disk zap node03:vdc`  
+`ceph-deploy disk zap node03:vdc`  
+and to create the OSD  
+`ceph-deploy osd create {ceph-node}:device-name`  
+for example  
+`ceph-deploy osd create node03:vdd`  
+With `ceph-deploy osd create` you cen prepare OSDs, deploy them to the OSD node(s) and activate them in one step. This command is a convenience method for executing the prepare and activate command sequentially.  
+ 
     
