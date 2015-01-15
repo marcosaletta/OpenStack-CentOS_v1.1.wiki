@@ -83,7 +83,8 @@ and change `SELINUX=enforcing` to `SELINUX=disabled`.
 Now it is possible to proceed with the installation using `ceph-deploy` as described in the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) guide.  
 The only difference is the option `--stable firefox` at the end of the command `ceph-deploy`:   
 `ceph-deploy install node01 node02 node03 --stable firefly`  
-The options force the version of ceph to firefly, to make sure that the newest giant is not installed instead.  
+The options force the version of ceph to firefly, to make sure that the newest giant is not installed instead.   
+   
 Follow the instructions of the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) until you reach the configuration of `OSD` nodes.  
 As first instance, as also suggested in [Ceph-Preflight](http://ceph.com/docs/master/start/quick-start-preflight/), it's easiest to use a directory instead of a full volume for the `OSD` daemons.  
 In each OSD node create the directory `/var/local/osd#`, where `#` is the number relative to the OSD.  
