@@ -59,7 +59,7 @@ These instructions and those that follow are taken from the [Ceph-Preflight](htt
 Than update your repository and install `ceph-deploy`:  
 `sudo yum update && sudo yum install ceph-deploy`  
 Check also that `openssh-server` in installed.  
-Edit (crete) the `/.ssh/config` file as follow:  
+Edit (create) the `/.ssh/config` file as follow:  
 ```
 Host node1  
    Hostname node1  
