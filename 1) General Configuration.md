@@ -96,7 +96,7 @@ Finally, to activate the OSDs
 `ceph-deploy osd activate {ceph-node}:/path/to/directory`  
 For example:  
 `ceph-deploy osd activate node2:/var/local/osd0 node3:/var/local/osd1`  
-If you are getting some authentication problems try first stopping iptables and then to copy two keys from the admin node to the OSD nodes:  
+If you are getting some authentication problems try first stopping iptables and then copy two keys from the admin node to the OSD nodes:  
 ```
 scp <cluster_name>.client.admin.keyring osd-node-name:/etc/ceph (or your osd-node installation directory)
 scp /var/lib/ceph/bootstrap-osd/ceph.keyring osd-node-name:/var/lib/ceph/bootstrap-osd  (create bootstrap-osd direcrory on osd-node if not there) 
