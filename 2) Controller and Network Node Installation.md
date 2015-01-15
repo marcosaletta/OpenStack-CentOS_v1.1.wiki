@@ -19,4 +19,10 @@ Replay "yes" to all the others.
 ##RabbitMQ  
   
 To install the messages broker `RabbitMQ`  
-`yum install --enablerepo=epel rabbitmq-server.noarch`   
+`yum install --enablerepo=epel rabbitmq-server.noarch`  
+Start the service  
+`service rabbitmq-server start`  
+and than change the password  
+`rabbitmqctl change_password guest $RABBIT_PASS`  
+where $RABBIT_PASS is a suitable password for the service.  
+
