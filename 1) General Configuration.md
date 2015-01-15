@@ -20,7 +20,7 @@ ONBOOT=yes
   
 **NOTE** To avoid problems in the installation of `Ceph` that will follow, edit the `HOSTNAME` field  in the `/etc/sysconfig/network` file using the name of the node in the public network. The modification will be set at the next reboot.      
   
-Make sure that ntp is installed (as described also in the guide) and has the right servers addresses for your environment in the `/etc/ntp.conf` file. In case of changes, restart the ntp service:  
+Make sure that `ntp` is installed (as described also in the guide) and has the right servers addresses for your environment in the `/etc/ntp.conf` file. In case of changes, restart the ntp service:  
 `service ntpdate restart`  
  
 Before going on update the system using:  
