@@ -16,7 +16,7 @@ BOOTPROTO=static
 IPADDR=10.10.20.5  
 ONBOOT=yes
 ```  
-`NETMASK`, `IPADDR` and  `HWADDR` are network dependent.  
+`NETMASK`, `IPADDR` and  `HWADDR` are relative to your environment.  
   
 **NOTE** To avoid problems in the installation of `Ceph` that will follow, edit the `HOSTNAME` field  in the `/etc/sysconfig/network` file using the name that the node has in the public network. The modification will be set at the next reboot.      
   
