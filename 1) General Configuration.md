@@ -61,14 +61,14 @@ Than update your repository and install `ceph-deploy`:
 Check also that `openssh-server` in installed.  
 Edit (create) the `/.ssh/config` file as follow:  
 ```
-Host node1  
-   Hostname node1  
+Host node01  
+   Hostname node01  
    User ceph  
-Host node2  
-   Hostname node2  
+Host node02  
+   Hostname node02  
    User ceph  
-Host node3  
-   Hostname node3  
+Host node03  
+   Hostname node03  
    User ceph
 ```   
 Make sure that the names of the nodes in this file are consistent with your environment.   
