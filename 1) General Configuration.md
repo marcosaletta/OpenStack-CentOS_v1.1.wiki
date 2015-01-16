@@ -29,8 +29,11 @@ Before going on update the system using:
 To install the required `python-mysqldb`:    
 `yum install MySQL-python.x86_64`  
   
-To install `epel` repository (if CentOS version is 6):  
-`su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm'`  
+To install `epel` repository (if CentOS version is 6):   
+```  
+wget http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+sudo rpm -Uvh epel-release-6*.rpm  
+```    
 If the version of CentOS is different please refer to   
 [EPEL FAQ](https://fedoraproject.org/wiki/EPEL/FAQ)  
   
