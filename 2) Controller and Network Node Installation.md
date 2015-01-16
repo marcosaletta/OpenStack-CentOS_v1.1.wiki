@@ -31,5 +31,8 @@ Ton install `Keystone` and `python-keystone` python libraries
 ```  
 yum install openstack-keystone.noarch  
 yum install python-keystone.noarch  
-```  
+```    
+Follow the steps described in the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) guide for the configuration of the service.  
+Remember the the name of the service is `openstack-keystone`, so you have to use this in order to start/stop/restart the service  
+`service openstack-keystone start`  
 
