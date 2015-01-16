@@ -25,4 +25,11 @@ Start the service
 and than change the password  
 `rabbitmqctl change_password guest $RABBIT_PASS`  
 where $RABBIT_PASS is a suitable password for the service.  
+  
+##Install Identity service (Keystone)  
+Ton install `Keystone` and `python-keystone` python libraries  
+```  
+yum install openstack-keystone.noarch  
+yum install python-keystone.noarch  
+```  
 
