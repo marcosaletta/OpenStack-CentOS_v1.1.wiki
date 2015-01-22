@@ -57,6 +57,8 @@ To install `glance`
 sudo yum install openstack-glance.noarch  
 yum install python-glanceclient.noarch  
 ```  
-
   
+If you need to install the python client for ceph during his configuration as backend  
+`sudo yum install python-ceph.x86_64`  
+   
    
