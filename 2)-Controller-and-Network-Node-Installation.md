@@ -49,7 +49,14 @@ expiration=3600
 provider=keystone.token.providers.uuid.Provider  
 driver=keystone.token.backends.sql.Token
 ```
-and set them if are commented.  
+and set them if are commented.    
+  
+## Install Image service (Glance)  
+To install `glance`  
+```  
+sudo yum install openstack-glance.noarch  
+yum install python-glanceclient.noarch  
+```  
+
   
    
-
