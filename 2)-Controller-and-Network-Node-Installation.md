@@ -39,5 +39,17 @@ Remember the the name of the service is `openstack-keystone`, so you have to use
 If you want to set up the cron for the expired tokens edit the `/etc/crontab` file adding  
 `  33 *  *  *  * /usr/bin/keystone-manage token_flush >/var/log/keystone/keystone-tokenflush.log`   
   
+Follow all the instructions in the Prisma guide.  
+If you are getting errors trying to use  
+'keystone --os-username=admin --os-password=$ADMIN_PASS --os-auth-url=http://controller:35357/v2.0 token-get'  
+to verify the installation, check the errors and the log file in `/var.log/keystone/keystone.log`  
+If the error is about identification (`HTTP 500`) and in the log there are warning and errors related to token and `wsgi`, you colud try to check in the `[token]` section of `/etc/keystone/keystone.conf` for  
+```  
+expiration=3600  
+provider=keystone.token.providers.uuid.Provider  
+driver=keystone.token.backends.sql.Token
+```
+and set them if are commented.  
+  
    
 
