@@ -61,4 +61,16 @@ yum install python-glanceclient.noarch
 If you need to install the python client for ceph during his configuration as backend  
 `sudo yum install python-ceph.x86_64`  
    
-   
+##Install Compute service (Nova)  
+  
+To install all the packages for the computer service on the controller node  
+```
+sudo yum install openstack-nova-api.noarch     
+sudo yum install openstack-nova-cert.noarch
+sudo yum install openstack-nova-conductor.noarch
+sudo yum install openstack-nova-consolle.noarch
+sudo yum install openstack-nova-scheduler.noarch
+sudo yum install python-novaclient.noarch   
+```  
+Use those names when you need to start/stop/restart the services.   
+    
