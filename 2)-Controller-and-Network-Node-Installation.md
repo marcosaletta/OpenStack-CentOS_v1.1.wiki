@@ -81,6 +81,19 @@ To install `Neutron`, after the creation of the database and keystone user
 sudo yum install openstack-neutron.noarch  
 sudo yum install openstack-neutron-ml2.noarch  
 sudo yum install -y python-neutronclient  
-```  
+```    
+  
+**WARNING** It's possibile to run across an issue trying to start or restart the `neutron-server` for the first time.  
+The lack of a configuration files makes the service unable to start, so the command 
+`service neutron-server status`  
+returns  
+`neutron is stopped`  
+and   
+`service neutron-server start`  
+returns nothing.  
+The problems in the lack of one of the configuration files required in the `configs` section of `/etc/init.d/neutron-server`.  
+The file is `/etc/neutron/plugin.ini`, so you need to create it  
+`touch /etc/neutron/plugin.ini`  
+If you run in to this problems try to use `$?` after `service neutron-server start` to search the error in the `/etc/init.d/neutron-server` and identify witch is the cause.
    
     
