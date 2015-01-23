@@ -72,5 +72,15 @@ sudo yum install openstack-nova-consolle.noarch
 sudo yum install openstack-nova-scheduler.noarch
 sudo yum install python-novaclient.noarch   
 ```  
-Use those names when you need to start/stop/restart the services.   
+Use those names when you need to start/stop/restart the services.  
+  
+## Install the Networking service  
+  
+To install `Neutron`, after the creation of the database and keystone user
+```  
+sudo yum install openstack-neutron.noarch  
+sudo yum install openstack-neutron-ml2.noarch  
+sudo yum install -y python-neutronclient  
+```  
+   
     
