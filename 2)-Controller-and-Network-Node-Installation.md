@@ -96,9 +96,11 @@ The file is `/etc/neutron/plugin.ini`, so you need to create it
 `touch /etc/neutron/plugin.ini`  
 If you run in to this problems try to use `$?` after `service neutron-server start` to search the error in the `/etc/init.d/neutron-server` and identify witch is the cause.  
   
-To install `neutron-plugin-openvswitch-agent`, `neutron-l3-agent` and neutron-dhcp-agent`, as described on the Prisma guide, you have only to  
+To install `neutron-plugin-openvswitch-agent`, `neutron-l3-agent` and `neutron-dhcp-agent`, as described on the Prisma guide, you have only to  
 `sudo yum install openstack-neutron-openvswitch.noarch`  
 the other packages are already installed.  
-
+After the configurations of `metadata`, `L3`, `DHCP` and `OpenVSvitch` plugins you have to start `openvswitch` and `neutron-openvswitch-agent`  
+`service openvswitch start`  
+`service neutron-openvswitch-agent start`  
    
     
