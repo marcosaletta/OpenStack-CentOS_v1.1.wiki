@@ -99,8 +99,15 @@ If you run in to this problems try to use `$?` after `service neutron-server sta
 To install `neutron-plugin-openvswitch-agent`, `neutron-l3-agent` and `neutron-dhcp-agent`, as described on the Prisma guide, you have only to  
 `sudo yum install openstack-neutron-openvswitch.noarch`  
 the other packages are already installed.  
-After the configurations of `metadata`, `L3`, `DHCP` and `OpenVSvitch` plugins you have to start `openvswitch` and `neutron-openvswitch-agent`  
+After the configurations of `metadata`, `L3` and `DHCP` plugins you have to start `openvswitch` and `neutron-openvswitch-agent`  
 `service openvswitch start`  
-`service neutron-openvswitch-agent start`  
+`service neutron-openvswitch-agent start`    
+  
+## Definition of bridges  
+  
+After `Neutron` you have to configure the `OpenVSwitch` service.  
+Before move on make sure that you ave installed `bridge-utils`  
+`sudo yum install bridge-utils`  
+ 
    
     
