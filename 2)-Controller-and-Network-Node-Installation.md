@@ -135,6 +135,16 @@ The bridge `br-ext` will be create and coupled to `eth0` by the configuration fi
 ovs-vsctl add-br br-ext  
 ovs-vsctl add-port br-ext eth0  
 ```  
-are not needed.  
+are not needed.    
+  
+## Install the dashboard (Horizon)  
+To install horizon  
+```  
+sudo yum install httpd  
+sudo yum install memcached.x86_64  
+sudo yum install mod_wsgi.x86_64  
+sudo yum install openstack-dashboard.noarch  
+```  
+
    
     
