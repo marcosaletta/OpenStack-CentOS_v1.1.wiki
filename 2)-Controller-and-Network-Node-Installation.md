@@ -103,11 +103,38 @@ After the configurations of `metadata`, `L3` and `DHCP` plugins you have to star
 `service openvswitch start`  
 `service neutron-openvswitch-agent start`    
   
-## Definition of bridges  
+## Creation of bridges  
   
 After `Neutron` you have to configure the `OpenVSwitch` service.  
 Before move on make sure that you ave installed `bridge-utils`  
 `sudo yum install bridge-utils`  
- 
+  
+In the `/etc/sysconfig/network-scripts/` folder edit the `ifcfg-eth0` file like 
+```  
+DEVICE="eth0"
+BOOTPROTO="dhcp"
+NM_CONTROLLED="NO"
+ONBOOT="yes"
+BRIDGE="br-ext"  
+```  
+In the same folder create the file `ifcfg-br-ext` in order to create a bridge  
+```  
+DEVICE=br-ext
+TYPE=Bridge
+ONBOOT=yes
+BOOTPROTO=dhcp
+DELAY=0  
+```  
+Then restart the `network` service  
+`service network restart`  
+Note that you might loose connectivity.  
+  
+**NOTE** This procedure is quite different from the one described in the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) guide.  
+The bridge `br-ext` will be create and coupled to `eth0` by the configuration files `ifcfg-*`, so   
+```  
+ovs-vsctl add-br br-ext  
+ovs-vsctl add-port br-ext eth0  
+```  
+are not needed.  
    
     
