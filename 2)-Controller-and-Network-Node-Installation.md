@@ -138,7 +138,7 @@ ovs-vsctl add-port br-ext eth0
 are not needed.    
   
 ## Install the dashboard (Horizon)  
-To install horizon  
+To install `Horizon`  
 ```  
 sudo yum install httpd  
 sudo yum install memcached.x86_64  
