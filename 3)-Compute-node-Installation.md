@@ -7,8 +7,15 @@ To install `nova-compute` on all compute nodes
 ```  
 [libvirt]
 ...
-virt_type = qemu  
+virt_type = qemu    
 ```  
+Before starting the `neutron-openvswitch-agent` service you have also to start `libvirtd` and `messagebus`   
+```  
+service libvirtd start  
+service messagebus start
+service openstack-nova-compute start
+```    
+  
   
 ## Install Networking components  
   
