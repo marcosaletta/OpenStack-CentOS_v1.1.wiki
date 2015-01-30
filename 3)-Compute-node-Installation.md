@@ -26,4 +26,11 @@ sudo yum install openstack-neutron-ml2
 sudo yum install openstack-neutron-openvswitch  
 ```    
   
-Remember that you have to restart also `openvswitch` service with `neutron-openvswitch-agent` before creating the bridge.
+Remember that you have to restart also `openvswitch` before `neutron-openvswitch-agent`.  
+Following the instructions of the prisma guide restart `openvswitch`   
+`service openvswitch restart`  
+create the bridge  
+`ovs-vsctl add-br br-int`   
+then restart `neutron-oprnvswitch-agent`  
+`service neutron-openvswitch-agent restart`  
+
