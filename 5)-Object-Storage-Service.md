@@ -23,7 +23,7 @@ To enable `rsync`, instead of using `/etc/default/rsync`, edit `/etc/xinetd.d/rs
 #      allows crc checksumming etc.
 service rsync
 {
-disable= no# change
+disable= no# change yes to no
 flags= IPv6
 socket_type= stream
 wait= no
