@@ -9,4 +9,28 @@ sudo yum install -y openstack-swift-account.noarch
 sudo yum install -y openstack-swift-object.noarch   
 sudo yum install -y openstack-swift-container.noarch   
 sudo yum install -y xfsprogs  
-```
+```  
+  
+After the definition of disks that are gonna to be used for `swift`, to install `rsync`  
+```  
+sudo yum install -y rsync
+sudo yum install -y xinetd  
+```  
+To enable `rsync`, instead of using `/etc/default/rsync`, edit `/etc/xinetd.d/rsync` like that  
+```  
+# default: off
+# description: The rsync server is a good addition to an ftp server, as it \
+#      allows crc checksumming etc.
+service rsync
+{
+disable= no# change
+flags= IPv6
+socket_type= stream
+wait= no
+user= root
+server= /usr/bin/rsync
+server_args= --daemon
+log_on_failure+= USERID
+}  
+```  
+Than create the `/etc/rsyncd.conf` file.
