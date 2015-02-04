@@ -33,4 +33,13 @@ server_args= --daemon
 log_on_failure+= USERID
 }  
 ```  
-Than create the `/etc/rsyncd.conf` file.
+Than create the `/etc/rsyncd.conf` file.  
+  
+## Install and configure the proxy node  
+  
+To install swift on the proxy node   
+```  
+sudo yum install -y swift  
+sudo yum intsall -y openstack-swift-proxy.noarch  
+sudo yum install -y python-swiftclient.noarch  
+```  
