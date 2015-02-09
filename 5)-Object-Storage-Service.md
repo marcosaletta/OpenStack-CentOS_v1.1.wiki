@@ -42,4 +42,18 @@ To install swift on the proxy node
 sudo yum install -y swift  
 sudo yum intsall -y openstack-swift-proxy.noarch  
 sudo yum install -y python-swiftclient.noarch  
+```    
+  
+Once the `swift proxy` node has been configured and the rings created, on all storages nodes edit  
 ```  
+/etc/swift/account-server.conf  
+/etc/swift/container-server.conf  
+/etc/swift/object-server.conf
+```  
+and change   
+`bind_ip = 127.0.0.1`  
+to  
+`bind_ip = 0.0.0.0`  
+Then restart all service using  
+`swift-init restart all`   
+on all nodes.
