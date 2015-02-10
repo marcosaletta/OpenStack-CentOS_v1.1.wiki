@@ -9,3 +9,7 @@ sudo yum install -y openstack-ceilometer-notification.noarch
 sudo yum install -y openstack-ceilometer-alarm.noarch  
 sudo yum install -y python-ceilometerclient.noarch  
 ```  
+  
+To install `mongodb`    
+`sudo yum install -y mongodb-server.x86_64` 
+  
