@@ -57,7 +57,7 @@ gpgcheck=1
 type=rpm-md  
 gpgkey=https://ceph.com/git/?p=ceph.git;a=blob_plain;f=keys/release.asc
 ```  
-for add the package to your repository.  
+for add the package to your repository, where you have to replace `ceph-release` with `firefly` and `distro with `el6` (if using CentOS 6).  
 These instructions and those that follow are taken from the [Ceph-Preflight](http://ceph.com/docs/master/start/quick-start-preflight/) guide.  
 Than update your repository and install `ceph-deploy`:  
 `sudo yum update && sudo yum install ceph-deploy`  
