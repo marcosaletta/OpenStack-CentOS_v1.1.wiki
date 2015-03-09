@@ -74,7 +74,7 @@ Host node03
    Hostname node03  
    User ceph
 ```   
-and set the permissions ad `chmod 600 ~/.ssh/config`.    
+and set the permissions as `chmod 600 ~/.ssh/config`.    
 Make sure that the names of the nodes in this file are consistent with your environment.   
 Befor proceeding with the ceph's installation is required to disabled `reuiretty` and `selinux`on all nodes.  
 To disable `requiretty` you must use  
