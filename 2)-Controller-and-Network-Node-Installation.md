@@ -61,6 +61,13 @@ yum install -y python-glanceclient.noarch
   
 If you need to install the python client for ceph during his configuration as backend  
 `sudo yum install -y python-ceph.x86_64`  
+**NOTE** To check where glance has put an image try:
+```  
+#mysql -h localhost -u root -p
+mysql> use glance;
+mysql> select value from image_locations where image_id="your image ID";  
+```  
+using the `ID` taken from `glance image-list`  
    
 ##Install Compute service (Nova)  
   
