@@ -4,8 +4,8 @@
 
 To install `mysql-python` and `mysql-server`  
 ```  
-yum install MySQL-python.x86_64  
-yum install mysql-server.x86_64  
+yum install -y MySQL-python.x86_64  
+yum install -y mysql-server.x86_64  
 ``` 
 If the request for the password of root doesn't start during the installation use  
 `service mysqld start`  
@@ -19,7 +19,7 @@ Replay "yes" to all the others.
 ##RabbitMQ  
   
 To install the messages broker `RabbitMQ`  
-`yum install --enablerepo=epel rabbitmq-server.noarch`  
+`yum install -y --enablerepo=epel rabbitmq-server.noarch`  
 Start the service  
 `service rabbitmq-server start`  
 and than change the password  
@@ -29,8 +29,8 @@ where $RABBIT_PASS is a suitable password for the service.
 ##Install Identity service (Keystone)  
 Ton install `Keystone` and `python-keystone` python libraries  
 ```  
-yum install openstack-keystone.noarch  
-yum install python-keystone.noarch  
+yum install -y openstack-keystone.noarch  
+yum install -y python-keystone.noarch  
 ```    
 Follow the steps described in the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) guide for the configuration of the service.  
 Remember the the name of the service is `openstack-keystone`, so you have to use this in order to start/stop/restart the service  
@@ -54,23 +54,23 @@ and set them if are commented.
 ## Install Image service (Glance)  
 To install `glance`  
 ```  
-sudo yum install openstack-glance.noarch  
-yum install python-glanceclient.noarch  
+sudo yum install -y openstack-glance.noarch  
+yum install -y python-glanceclient.noarch  
 ```  
   
 If you need to install the python client for ceph during his configuration as backend  
-`sudo yum install python-ceph.x86_64`  
+`sudo yum install -y python-ceph.x86_64`  
    
 ##Install Compute service (Nova)  
   
 To install all the packages for the computer service on the controller node  
 ```
-sudo yum install openstack-nova-api.noarch     
-sudo yum install openstack-nova-cert.noarch
-sudo yum install openstack-nova-conductor.noarch
-sudo yum install openstack-nova-consolle.noarch
-sudo yum install openstack-nova-scheduler.noarch
-sudo yum install python-novaclient.noarch   
+sudo yum install -y openstack-nova-api.noarch     
+sudo yum install -y openstack-nova-cert.noarch
+sudo yum install -y openstack-nova-conductor.noarch
+sudo yum install -y openstack-nova-consolle.noarch
+sudo yum install -y openstack-nova-scheduler.noarch
+sudo yum install -y python-novaclient.noarch   
 ```  
 Use those names when you need to start/stop/restart the services.  
   
@@ -78,8 +78,8 @@ Use those names when you need to start/stop/restart the services.
   
 To install `Neutron`, after the creation of the database and keystone user
 ```  
-sudo yum install openstack-neutron.noarch  
-sudo yum install openstack-neutron-ml2.noarch  
+sudo yum install -y openstack-neutron.noarch  
+sudo yum install -y openstack-neutron-ml2.noarch  
 sudo yum install -y python-neutronclient  
 ```    
   
