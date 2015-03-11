@@ -15,6 +15,7 @@ to set the password. The first time you use this command, obviously, there wont 
 The next question is `Set root password?`, so replay yes and chose the root's password for the database.  
 It's recommended to chose something strong and different for the system's one.  
 Replay "yes" to all the others.   
+To configure mysql using the my.conf file, as described in the [Prisma](https://github.com/pon-prisma/OpenStack-Installation-Guide/wiki/1.-General-Configuration) guide, remember that the file is directly in `/etc/my.conf`  
   
 ##RabbitMQ  
   
