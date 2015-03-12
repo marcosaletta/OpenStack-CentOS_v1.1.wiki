@@ -145,6 +145,17 @@ ovs-vsctl add-port br-ext eth0
 ```  
 are not needed.    
   
+**NOTE** To use `nat`  
+in `/etc/sysctl.conf` set  
+`net.ipv4.ip_forward = 1`    
+and do      
+`sysctl -p /etc/sysctl.conf`      
+Than you can use `iptables` and `masquerade`  
+`iptables -t nat -A POSTROUTING -o $ext-interface -j MASQUERADE`  
+where `$ext-interface` is the name of the interface for the external network (for example `eth0`).  
+If you have set the bridge as described above, you have to use the name of the bridge.    
+    
+  
 ## Install the dashboard (Horizon)  
 To install `Horizon`  
 ```  
