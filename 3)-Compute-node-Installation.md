@@ -36,5 +36,5 @@ then restart `neutron-oprnvswitch-agent`
   
 ## Configure Live Migration  
   
-In order to configure live migration change the lines in `/etc/libvirt/libvirtd.con/ as described in the Prisma guide.  
+In order to configure live migration change the lines in `/etc/libvirt/libvirtd.con/` as described in the Prisma guide.  
 **NOTE** The files `/etc/init/libvirt-bin.conf` and `/etc/default/libvirt-bin` are note presents, so you need only to change the first one. (PUNTO DA CONTROLLARE)  
