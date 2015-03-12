@@ -153,6 +153,21 @@ sudo yum install memcached.x86_64
 sudo yum install mod_wsgi.x86_64  
 sudo yum install openstack-dashboard.noarch  
 ```  
-
+  
+**Note** The configuration file for `memcached` is in  
+`/etc/sysconfig/memcached`  
+In this file add 
+`OPTIONS="-l 127.0.0.1"`  
+Check if the `CACHES['default']['LOCATION']` in `/etc/openstack-dashboard/local_settings.py` match with the values in `/etc/sysconfig/memcached`.  
+Restart the `httpd` and `memcached` services  
+```
+service httpd restart  
+service memcached restart
+```  
+Now you can access the dashboard from  
+`http://node-name/dashboard`  
+were `node-name` in the name that you have specified in the `OPENSTACK-HOST` field in `/etc/openstack-dashboard/local_settings`.  
+Use the hostname of the node on the pubblic network if you want to reach the node from outside.
+ 
    
     
