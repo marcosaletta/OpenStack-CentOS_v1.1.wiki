@@ -18,3 +18,6 @@ Per la creazione dei volumi ISCSI sul Thecus:
 Il volume creato viene mostrato nella lista.  
   
 ## Installazione volumi target sulle macchine
+  
+http://www.server-world.info/en/note?os=CentOS_6&p=iscsi&f=2  
+https://www.synology.com/en-us/knowledgebase/tutorials/518
