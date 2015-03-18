@@ -9,7 +9,11 @@ sudo yum install -y openstack-swift-account.noarch
 sudo yum install -y openstack-swift-object.noarch   
 sudo yum install -y openstack-swift-container.noarch   
 sudo yum install -y xfsprogs  
-```  
+```    
+  
+To create a partion on the disk(s) that you would use for `swift` use  
+`fdisk /dev/$disk`  
+,where `$disk` is the id of the disk, for example `/dev/sdb/`, and use `n` for create a new primary partition and `w` to save it and exit. 
   
 After the definition of disks that are gonna to be used for `swift`, to install `rsync`  
 ```  
