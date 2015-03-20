@@ -50,4 +50,4 @@ per esempio
 NOTA: E' sufficiente anche solo il nome del volume, se non sussistono omonimia, senza specificare ip e porta:  
 `iscsiadm -m node --targetname "iqn.2010--10.synology--iscsi:newvirtualdisk.1" --login`
   
-A questo punto si ha a disposizione un volume vuoto, da formattare ecc ecc. E' possibile osservare l'aggiunta del volume per esempio facendo fdisk.
+A questo punto si ha a disposizione un volume vuoto, da formattare ecc ecc. E' possibile osservare l'aggiunta del volume per esempio facendo `fdisk`.
