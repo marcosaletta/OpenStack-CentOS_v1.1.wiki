@@ -19,5 +19,34 @@ Il volume creato viene mostrato nella lista.
   
 ## Installazione volumi target sulle macchine
   
-http://www.server-world.info/en/note?os=CentOS_6&p=iscsi&f=2  
-https://www.synology.com/en-us/knowledgebase/tutorials/518
+Le informazioni riportate in seguito sono tratte principalmente da [server-world](http://www.server-world.info/en/note?os=CentOS_6&p=iscsi&f=2) e da [synonology](https://www.synology.com/en-us/knowledgebase/tutorials/518)  
+    
+Controllare innanzitutto di avere installato `iscsi initiator`  
+`yum -y install iscsi-initiator-utils`  
+  
+Se si e' scelto di impostare `password` e `username` per il volume e' necessario editare  
+`vi /etc/iscsi/iscsid.conf`    
+nel seguente modo:  
+```    
+# line 53: uncomment    
+node.session.auth.authmethod = CHAP    
+# line 57,58: uncomment and set username and password which set on iSCSI Target    
+node.session.auth.username =$username    
+node.session.auth.password =$password    
+```    
+Procedere quindi con la ricerca del `target iSCSI`      
+`iscsiadm -m discovery -t sendtargets -p $IP_TARGET_DEVICE`    
+che rende una lista di volumi esportati dal device che fornisce lo storage.    
+
+Confermare quindi l'avvenuta scoperta con   
+`iscsiadm -m node -o show`    
+che rende una lista molto lunga.    
+  
+A questo punto e' possibile procede attaccando il volume iSCSI alla macchina eseguendo il login sul volume:  
+`iscsiadm -m node --targetname "$VOLUME_NAME" --portal "$IP_TARGET_DEVIDE:$PORT" --login`  
+per esempio     
+`iscsiadm -m node --targetname "iqn.2010--10.synology--iscsi:newvirtualdisk.1" --portal "192.168.0.227:3260" --login`    
+    
+NOTA: E' sufficiente anche solo il nome del volume, se non sussistono omonimia, senza specificare ip e porta.
+  
+A questo punto si ha a disposizione un volume vuoto, da formattare ecc ecc. E' possibile osservare l'aggiunta del volume per esempio facendo fdisk.
