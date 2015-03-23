@@ -23,7 +23,16 @@ and the install `mongodb` with
   
 The service after the installation is stopped. To start it use   
 `service mongod start`  
-After the first start are also generated the files in `/var/lib/mongodb/journal/`.  
+After the first start are also generated the files in `/var/lib/mongodb/journal/`.    
+  
+Since with the instructions above the version of mongo installed is `3.0`, the correct syntax for the creation of `ceilometer` user for the database of the service is  
+```
+# mongo --host $CONTROLLER_PUBLIC_IP --eval '
+db = db.getSiblingDB("ceilometer");
+db.createUser({user: "ceilometer", pwd: "$CEILOMETER_DBPASS", roles: [ "readWrite", "dbAdmin" ]})'  
+```
+instead if `db.addUser`.  
+
   
     
   
