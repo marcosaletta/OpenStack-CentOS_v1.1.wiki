@@ -50,4 +50,10 @@ per esempio
 NOTA: E' sufficiente anche solo il nome del volume, se non sussistono omonimia, senza specificare ip e porta:  
 `iscsiadm -m node --targetname "iqn.2010--10.synology--iscsi:newvirtualdisk.1" --login`
   
-A questo punto si ha a disposizione un volume vuoto, da formattare ecc ecc. E' possibile osservare l'aggiunta del volume per esempio facendo `fdisk`.
+A questo punto si ha a disposizione un volume vuoto, da formattare ecc ecc. E' possibile osservare l'aggiunta del volume per esempio facendo `fdisk`.  
+  
+Utilizzando `fdisk /dev/$dev-name` posso creare una partizione scegliendo `n` dal menu che si apre.   
+Seleziono quindi `p` per una partizione primaria, `1` per il numero e premo invio per le successive. Salvo ed esco con `w`.    
+  
+Se e' necessario posso poi formattare `ext4` (per esempio) utilizzo   
+`mkfs -t ext4 /dev/$dev-name`  
